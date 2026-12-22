@@ -1,0 +1,13 @@
+{
+  "name": "breach",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "python build.py",
+    "test": "node test/lessons.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.0.0"
+  }
+}
